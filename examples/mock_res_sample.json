@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "action": "rebuild_and_check",
+  "doc_path": "D:\\DEMO_CAD\\sample_jig_assy.SLDASM",
+  "config_name": "CLAMP_CLOSED",
+  "updated_equations": 4,
+  "rebuilt": true,
+  "feature_error_count": 0,
+  "feature_errors": [],
+  "interference_count": 0,
+  "interferences": [],
+  "dimensions": [
+    {
+      "name": "D1@BaseSketch@base_plate.Part",
+      "value_mm": 300.0,
+      "tol_type": 4,
+      "tol_min_mm": -0.1,
+      "tol_max_mm": 0.1,
+      "hole_fit": "",
+      "shaft_fit": ""
+    },
+    {
+      "name": "D2@PinHole@base_plate.Part",
+      "value_mm": 10.0,
+      "tol_type": 7,
+      "tol_min_mm": 0.0,
+      "tol_max_mm": 0.015,
+      "hole_fit": "H7",
+      "shaft_fit": ""
+    }
+  ]
+}

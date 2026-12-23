@@ -1,0 +1,28 @@
+# CAD / 図面 / バイナリ類（絶対にコミットしない）
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.SLD*
+~$*
+*.STEP
+*.step
+*.STP
+*.stp
+*.IGS
+*.igs
+*.DXF
+*.dxf
+*.DWG
+*.dwg
+*.pdf
+*.xlsx
+*.xls
+
+# キュー一時ファイル・キャッシュ
+req.json
+res.json
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

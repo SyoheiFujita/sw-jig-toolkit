@@ -1,0 +1,12 @@
+{
+  "action": "rebuild_and_check",
+  "doc_path": "D:\\DEMO_CAD\\sample_jig_assy.SLDASM",
+  "config_name": "CLAMP_CLOSED",
+  "save_doc": false,
+  "equations": {
+    "BASE_W": "300mm",
+    "BASE_D": "200mm",
+    "PIN_PITCH": "120mm",
+    "ESCAPE_OFFSET": "15mm"
+  }
+}

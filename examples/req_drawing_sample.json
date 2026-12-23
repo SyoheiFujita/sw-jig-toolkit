@@ -1,0 +1,17 @@
+{
+  "action": "export_drawing",
+  "model_path": "D:\\DEMO_CAD\\sample_jig_assy.SLDASM",
+  "template_path": "D:\\DEMO_CAD\\templates\\A3_predefined.DRWDOT",
+  "output_pdf_path": "D:\\DEMO_OUT\\01_PDF\\sample_jig_assy.pdf",
+  "output_drw_path": "D:\\DEMO_OUT\\sample_jig_assy.SLDDRW",
+  "insert_model_annotations": true,
+  "insert_bom": true,
+  "bom_template_path": "C:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\lang\\japanese\\bom-standard.sldbomtbt",
+  "bom_configuration": "CLAMP_CLOSED",
+  "auto_balloon": true,
+  "insert_hole_table": false,
+  "hole_table_template_path": "C:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\lang\\japanese\\standard hole table--letters.sldholtbt",
+  "hole_origin_name": "",
+  "hole_face_name": "",
+  "close_after_export": true
+}

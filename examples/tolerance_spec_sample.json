@@ -1,0 +1,40 @@
+{
+  "jig_name": "SAMPLE_INSPECTION_JIG_REV01",
+  "two_pin_checks": [
+    {
+      "name": "workpiece_locating_pins_phi10_round_and_diamond",
+      "nominal_mm": 10.0,
+      "hole_fit": "H7",
+      "pin_fit": "g6",
+      "pitch_tol_base_mm": 0.02,
+      "pitch_tol_part_mm": 0.02,
+      "use_diamond_pin": true,
+      "diamond_relief_mm": 0.15,
+      "max_allowed_play_mm": 0.04
+    }
+  ],
+  "bolt_checks": [
+    {
+      "name": "riser_block_M6_fixed_bolts",
+      "bolt_dia_mm": 6.0,
+      "through_hole_min_mm": 6.6,
+      "pitch_tol_base_mm": 0.1,
+      "pitch_tol_part_mm": 0.1,
+      "fastener_type": "fixed"
+    }
+  ],
+  "stackup_checks": [
+    {
+      "name": "datum_to_clamp_contact_height",
+      "target_min_mm": 44.85,
+      "target_max_mm": 45.15,
+      "require_wc": true,
+      "monte_carlo_samples": 5000,
+      "items": [
+        { "name": "base_plate_thickness", "sign": 1, "nom": 20.0, "tol_plus": 0.05, "tol_minus": -0.05 },
+        { "name": "spacer_shim", "sign": 1, "nom": 5.0, "tol_plus": 0.02, "tol_minus": -0.02 },
+        { "name": "locator_block_height", "sign": 1, "nom": 20.0, "tol_plus": 0.05, "tol_minus": -0.05 }
+      ]
+    }
+  ]
+}
